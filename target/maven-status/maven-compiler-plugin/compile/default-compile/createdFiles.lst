@@ -1,0 +1,12 @@
+com\platform\operations\messaging\domain\model\MessageType.class
+com\platform\operations\messaging\domain\model\Conversation$ConversationBuilder.class
+com\platform\operations\messaging\domain\model\ConversationType.class
+com\platform\operations\messaging\domain\model\Message.class
+com\platform\operations\messaging\api\MessagingController.class
+com\platform\operations\messaging\MessagingServiceApplication.class
+com\platform\operations\messaging\service\MessagingService.class
+com\platform\operations\messaging\domain\model\Conversation.class
+com\platform\operations\messaging\domain\model\Message$MessageBuilder.class
+com\platform\operations\messaging\domain\model\MessageStatus.class
+com\platform\operations\messaging\repository\MessageRepository.class
+com\platform\operations\messaging\repository\ConversationRepository.class
